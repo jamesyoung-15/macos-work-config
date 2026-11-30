@@ -37,11 +37,20 @@ Below is for my Aerospace workflow (0.20.2-Beta). Check [docs](https://nikitabob
 #### 1. Set keyboard shortcut settings
 
 - Go to `Settings -> Keyboard -> Keyboard Shortcuts`
-- In `Modifier Keys`, swap `Command` and `Ctrl` to mimic more of my Linux keyboard shortcuts
+- Leave `Modifier Keys` at defaults; Karabiner-Elements does the swapping (see below)
 - In `Windows -> Halves`, change all the tile keybindings to something random since I use those keybindings for aerospace
 - Turn off all potential keyboard shortcut conflicts, some are:
   - `Mission Control` shortcuts
   - Most `Windows` shortcuts
+
+#### 1b. Karabiner-Elements (modifier swap)
+
+- Link the config: `ln -sf ~/macos-config-work/karabiner/karabiner.json ~/.config/karabiner/karabiner.json`
+- Karabiner only reloads when the symlink itself changes, so after editing the repo file run `touch -h ~/.config/karabiner/karabiner.json`
+- PC keyboards (Ctrl, Super, Alt): Ctrl -> Command, Super -> Option, Alt -> Ctrl
+- MacBook built-in keyboard: Command and Ctrl swapped
+- Inside kitty, Ctrl stays a real Ctrl so nvim/opencode keybinds match Linux
+- If Karabiner is ever unavailable: swap the keys per keyboard in `Modifier Keys` instead and restore the cmd bindings in kitty's `macos.conf` (nix-config commit `7fb04e0`)
 
 #### 2. Fix Mission Control Windows Size
 
