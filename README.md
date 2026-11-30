@@ -49,6 +49,7 @@ Below is for my Aerospace workflow (0.20.2-Beta). Check [docs](https://nikitabob
 - Karabiner only reloads when the symlink itself changes, so after editing the repo file run `touch -h ~/.config/karabiner/karabiner.json`
 - PC keyboards (Ctrl, Super, Alt): Ctrl -> Command, Super -> Option, Alt -> Ctrl
 - MacBook built-in keyboard: Command and Ctrl swapped
+- Outside kitty/VSCode, Ctrl+Left/Right is sent as macOS Control+arrow and `keybindings/DefaultKeyBinding.dict` turns that into word skip/select (works in Chrome; not Teams/TextEdit). Link it: `mkdir -p ~/Library/KeyBindings && ln -sf ~/macos-config-work/keybindings/DefaultKeyBinding.dict ~/Library/KeyBindings/DefaultKeyBinding.dict`. Revert: remove the symlink and the last Karabiner rule
 - Inside kitty, Ctrl stays a real Ctrl so nvim/opencode keybinds match Linux
 - If Karabiner is ever unavailable: swap the keys per keyboard in `Modifier Keys` instead and restore the cmd bindings in kitty's `macos.conf` (nix-config commit `7fb04e0`)
 

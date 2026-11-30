@@ -1,0 +1,7 @@
+{
+    /* Ctrl+Left/Right (sent by Karabiner as macOS Control+arrow) = move/select by word */
+    "^\UF702" = "moveWordLeft:";
+    "^\UF703" = "moveWordRight:";
+    "^$\UF702" = "moveWordLeftAndModifySelection:";
+    "^$\UF703" = "moveWordRightAndModifySelection:";
+}
